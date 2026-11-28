@@ -815,3 +815,4 @@ footer.ft .flegal a{font-size:13px;color:var(--mute)}
 .qi{color:#0A0A0A!important}
 #results article strong{color:var(--glacier)!important}
 .fb.hot .fnt i{background:var(--glacier)!important}
+@media (min-width:900px) and (max-width:1060px){.pnav a{font-size:14px;padding:8px 10px}.pnav{gap:2px}}
